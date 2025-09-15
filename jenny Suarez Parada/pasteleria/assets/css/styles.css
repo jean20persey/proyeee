@@ -1,0 +1,162 @@
+/* Fuente y base general */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Encabezado */
+.navbar {
+    background-color: #000;
+    padding: 12px 24px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.6rem;
+}
+
+.navbar-nav .nav-link {
+    color: #ccc;
+    margin-left: 20px;
+    font-size: 1rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #f7bfb4;
+}
+
+/* Banner visual principal */
+.container-fluid img {
+    width: 100%;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+/* Banner de bienvenida */
+.banner {
+    background-color: #2c2c2c;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.banner h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #ffb6b9;
+}
+
+.banner p {
+    font-size: 1.2rem;
+    color: #ddd;
+}
+
+/* Título de sección */
+h2 {
+    color: #f0f0f0;
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+}
+
+/* Tarjetas de productos */
+.card {
+    background-color: #2a2a2a;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #333;
+}
+
+/* Imagen del producto ajustada */
+.card-img-top {
+    display: block;
+    max-height: 180px;
+    width: auto;
+    margin: 0 auto;
+    object-fit: scale-down;
+    padding: 6px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.06);
+}
+
+.card-title {
+    font-size: 1.2rem;
+    color: #ffb6b9;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    color: #ccc;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: #ffb6b9;
+    border-color: #ffb6b9;
+    color: #1c1c1c;
+    border-radius: 6px;
+}
+
+.btn-primary:hover {
+    background-color: #ffa5ab;
+    border-color: #ffa5ab;
+    color: #000;
+}
+
+/* Formulario de cantidad */
+.input-group input[type="number"] {
+    width: 80px;
+}
+
+/* Footer */
+footer {
+    background-color: #000;
+    padding: 30px 0;
+    border-top: 1px solid #2a2a2a;
+    color: #aaa;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+footer a {
+    color: #ffb6b9;
+    text-decoration: none;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    color: #fff;
+}
+
+/* Redes sociales */
+.social-icons a {
+    font-size: 20px;
+    color: #ffb6b9;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #fff;
+}
+
+/* Toast animado */
+.toast {
+    opacity: 0.95;
+    font-size: 0.9rem;
+    border-radius: 6px;
+}

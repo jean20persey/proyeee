@@ -1,0 +1,47 @@
+body {
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    background-color: #2a2a2a;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffb6b9;
+}
+
+.form-label {
+    color: #ccc;
+}
+
+.form-control {
+    background-color: #1f1f1f;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 6px;
+}
+
+.form-control:focus {
+    border-color: #ffb6b9;
+    box-shadow: 0 0 0 0.2rem rgba(255, 182, 185, 0.3);
+}
+
+.btn-primary {
+    background-color: #ffb6b9;
+    border: none;
+    color: #1c1c1c;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.btn-primary:hover {
+    background-color: #ffa5ab;
+    color: #000;
+}

@@ -1,0 +1,161 @@
+/* ======= Base general ======= */
+body {
+    background-color: #1c1c1c;
+    color: #f0f0f0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ======= Título principal ======= */
+h2 {
+    font-size: 1.8rem;
+    color: #ffb6b9;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+/* ======= Formulario ======= */
+.form-label {
+    color: #ddd;
+    font-weight: 500;
+}
+
+.form-control,
+.form-select {
+    background-color: #2c2c2c;
+    border: 1px solid #444;
+    color: #fff;
+    border-radius: 6px;
+    transition: border-color 0.2s ease;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #ffb6b9;
+    box-shadow: 0 0 0 0.2rem rgba(255, 182, 185, 0.3);
+}
+
+/* Ajuste de ancho para inputs del formulario */
+.campo-ajustado {
+    max-width: 500px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ======= Botones ======= */
+.btn-primary {
+    background-color: #ffb6b9;
+    border: none;
+    color: #1c1c1c;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #ffa5ab;
+    color: #000;
+}
+
+.btn-warning {
+    background-color: #ffe082;
+    border: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #ffd54f;
+    color: #000;
+}
+
+.btn-danger {
+    background-color: #ff4f6f;
+    border: none;
+    color: #fff;
+}
+
+.btn-danger:hover {
+    background-color: #e63950;
+    color: #fff;
+}
+
+.btn-secondary {
+    background-color: #999;
+    border: none;
+    color: #fff;
+}
+
+.btn-secondary:hover {
+    background-color: #aaa;
+    color: #fff;
+}
+
+/* ======= Alertas ======= */
+.alert-success {
+    background-color: #2a2a2a;
+    border: 1px solid #4caf50;
+    color: #9af7b3;
+}
+
+.alert-warning {
+    background-color: #2a2a2a;
+    border: 1px solid #f44336;
+    color: #f9bdbd;
+}
+
+/* ======= Tabla de productos ======= */
+.table {
+    background-color: #2c2c2c;
+    border-radius: 8px;
+    overflow: hidden;
+    color: #fff;
+}
+
+.table th {
+    background-color: #2a2a2a;
+    color: #ffb6b9;
+    border-bottom: 1px solid #444;
+    font-weight: bold;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* ======= Imagen del producto ======= */
+img {
+    border-radius: 8px;
+    border: 1px solid #555;
+}
+
+/* ======= Responsividad móvil ======= */
+@media (max-width: 576px) {
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    .table th,
+    .table td {
+        font-size: 0.85rem;
+    }
+
+    .btn {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+    }
+
+    .card-body {
+        padding: 1.5rem;
+    }
+
+    .campo-ajustado {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 0.95rem;
+    }
+}
